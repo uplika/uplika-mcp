@@ -14,7 +14,7 @@ This repository holds setup notes for the hosted server. The server itself is a 
 
 ## Channels
 
-As of 2026-10-16: Threads, Instagram, YouTube, Facebook, Bluesky, Telegram and TikTok publish today. Naver Blog works through the uplika Chrome extension in your own browser. Current status and each channel's limits: https://uplika.com/en/docs/platforms
+As of 2026-10-30: Threads, Instagram, YouTube, Facebook, TikTok, Pinterest, Bluesky, Telegram, Discord and Ghost publish today. Naver Blog and Naver Clip work through the uplika browser extension (Chrome, Edge or Whale) in your own browser. Current status and each channel's limits: https://uplika.com/en/docs/platforms
 
 ## Connect your agent
 
